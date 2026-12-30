@@ -1,6 +1,6 @@
-# Juno PM By fatima Mekkaoui
+# Juno PM By Fatima Mekkaoui
 
-> _(one-line pitch: what Juno does, for whom, in one sentence)_
+> An AI Associate Product Manager that transforms scattered customer signals across Slack, Jira, and Notion into prioritized, evidence-backed insights, empowering Product Managers to make faster, smarter, and more trustworthy decisions.
 
 _Your name · cohort · date_
 
