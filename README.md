@@ -2,7 +2,7 @@
 
 > An AI Associate Product Manager that transforms scattered customer signals across Slack, Jira, and Notion into prioritized, evidence-backed insights, empowering Product Managers to make faster, smarter, and more trustworthy decisions.
 
-_Your name · cohort · date_
+_Fatima Mekkaoui — Product School, AI Product Management Certification · 24/12/2026_
 
 This repo is my final project for the **AI Product Management Certification**. Each module's artifact lives in its own folder.
 
